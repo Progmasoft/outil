@@ -22,8 +22,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # The commands of a task run through sh, which these systems have.
-        os: [ubuntu-26.04, macos-15]
+        # macOS runs in macos.yml, nightly and by hand.
+        os: [ubuntu-26.04]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     steps:
