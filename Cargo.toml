@@ -21,7 +21,7 @@ publish = false
 [workspace.dependencies]
 json5 = "=1.3.7"
 # Only for json5, which reads through Serde.
-serde = "=1.0.229"
+serde = "=1.0.230"
 thiserror = "=2.0.21"
 outil-core = { path = "crates/outil-core" }
 outil-fyaml-rs = { path = "crates/outil-fyaml-rs", version = "0.1.0", registry = "progmasoft" }
